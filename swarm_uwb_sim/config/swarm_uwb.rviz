@@ -1,0 +1,33 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Displays:
+    - Class: rviz_common/Grid
+      Enabled: true
+      Cell Size: 0.1
+      Color: 160; 160; 164
+      Plane Cell Count: 20
+      Reference Frame: static_anchor
+      Name: Grid
+    - Class: rviz_common/MarkerArray
+      Enabled: true
+      Marker Topic: /swarm/markers
+      Name: Swarm Markers
+    - Class: rviz_common/Axes
+      Enabled: true
+      Length: 0.15
+      Name: Ancora Estatica
+      Reference Frame: static_anchor
+    - Class: rviz_common/TF
+      Enabled: true
+      Name: TF
+  Global Options:
+    Background Color: 20; 20; 20
+    Fixed Frame: static_anchor
+  Views:
+    Current:
+      Class: rviz_common/TopDownOrtho
+      Scale: 600
+      X: 0.0
+      Y: 0.0
